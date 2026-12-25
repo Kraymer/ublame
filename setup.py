@@ -48,7 +48,7 @@ setup(
     packages=["ublame",],
     entry_points={"console_scripts": ["ublame = ublame:ublame_cli"]},
     install_requires=read_rsrc("requirements.txt").split("\n"),
-    extras_require={"test": ["coverage>=5,<6", "nose>1.3", "tox>=3",]},
+    extras_require={"test": ["coverage>=7,<8", "nose>1.3", "tox>=3",]},
     classifiers=[
         "License :: OSI Approved :: MIT License",
         "Programming Language :: Python",
